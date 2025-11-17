@@ -1,0 +1,4 @@
+.venv/*
+mnist_data*
+*.pth
+*.png
